@@ -8,7 +8,7 @@ Bahçeşehir Üniversitesi **GEP1316 Kodlama Okuryazarlığı** dersi kapsamınd
 ## Sayfalar
 - **`index.html`**: Kısa tanıtım, uzmanlık alanları, CV indirme ve sosyal bağlantılar
 - **`hakkimda.html`**: Dijital Oyun Tasarımı eğitim geçmişi, staj deneyimi ve kodlama/YZ değerlendirmesi
-- **`projeler.html`**: 10 oyun projesinin oynanış videoları, "Ne Öğrendim?" notları ve motor bazlı arama/filtreleme
+- **`projeler.html`**: 12 oyun projesinin oynanış videoları, "Ne Öğrendim?" notları ve motor bazlı arama/filtreleme
 - **`iletisim.html`**: Tarayıcı tarafında doğrulanan iletişim formu ve veri gizliliği aydınlatma notu
 
 ## Kullanılan Teknolojiler & Özellikler
